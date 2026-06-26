@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City General Hospital | Compassionate Care in Kampala</title>
+    <link rel="stylesheet" href="hospital.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">CG</div>
+                <h1>City General Hospital</h1>
+            </div>
+
+            <button id="hamburger" class="hamburger">☰</button>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#specialists">Specialists</a></li>
+                    <li><a href="#book">Book Consultation</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#book" class="book-btn">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Expert Medical Care,<br>Just a Click Away</h2>
+            <p>World-class healthcare services and virtual consultations with trusted specialists in Kampala.</p>
+            <div class="hero-buttons">
+                <button onclick="alert('Emergency: Call 999 or 911 in Uganda')" class="emergency-btn">
+                    <i class="fas fa-phone"></i> Emergency: 999 / 911
+                </button>
+                <a href="#book" class="appointment-btn">Book Appointment Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <h2 class="section-title">Our Medical Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon">❤️</div>
+                <h3>Cardiology</h3>
+                <p>Heart check-ups, ECG analysis, and comprehensive cardiac care.</p>
+                <span class="fee">UGX 100,000</span>
+            </div>
+            <div class="service-card">
+                <div class="icon">🧸</div>
+                <h3>Pediatrics</h3>
+                <p>Child healthcare, vaccinations, and developmental support.</p>
+                <span class="fee">UGX 75,000</span>
+            </div>
+            <div class="service-card">
+                <div class="icon">🩹</div>
+                <h3>Dermatology</h3>
+                <p>Skin, hair, and nail treatments by experienced specialists.</p>
+                <span class="fee">UGX 85,000</span>
+            </div>
+            <div class="service-card">
+                <div class="icon">🩺</div>
+                <h3>General Medicine</h3>
+                <p>Health screenings, flu treatment, and everyday medical care.</p>
+                <span class="fee">UGX 50,000</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialists Section -->
+    <section id="specialists" class="section bg-light">
+        <h2 class="section-title">Meet Our Specialists</h2>
+        <div class="specialists-grid">
+            <div class="specialist-card">
+                <img src="images.jpg/regan.jpg" alt="Dr. Reagan">
+                <h4>Dr. Reagan</h4>
+                <p>Cardiologist</p>
+            </div>
+            <div class="specialist-card">
+                <img src="images.jpg/morgan.jpg" alt="Dr. Morgan">
+                <h4>Dr. Morgan</h4>
+                <p>Pediatrician</p>
+            </div>
+            <div class="specialist-card">
+                <img src="images.jpg/aiene.jpg" alt="Dr. Arthur">
+                <h4>Dr. Arthur</h4>
+                <p>Dermatologist</p>
+            </div>
+            <div class="specialist-card">
+                <img src="images.jpg/emma.jpg" alt="Dr. Emma">
+                <h4>Dr. Emma</h4>
+                <p>General Physician</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Consultation Section -->
+    <section id="book" class="section">
+        <h2 class="section-title">Book a Consultation</h2>
+        <p class="section-subtitle">Fill the form below and our team will contact you within 24 hours.</p>
+        
+        <div class="form-container">
+            <!-- Paste your original form here -->
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Patient Information</legend>
+                    <label for="fname">Full Name:</label>
+                    <input type="text" id="fname" name="fname" required placeholder="John Doe">
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required placeholder="john@example.com">
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="+256 700 123 456">
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Appointment Details</legend>
+                    <label for="dept">Select Department:</label>
+                    <select id="dept" name="dept">
+                        <option value="general">General Medicine</option>
+                        <option value="cardio">Cardiology</option>
+                        <option value="peds">Pediatrics</option>
+                        <option value="derma">Dermatology</option>
+                    </select>
+
+                    <label>Preferred Consultation Method:</label>
+                    <div class="radio-group">
+                        <input type="radio" id="in-person" name="method" value="in-person" checked>
+                        <label for="in-person">In-Person</label>
+                        <input type="radio" id="video" name="method" value="video">
+                        <label for="video">Video Call</label>
+                    </div>
+
+                    <label for="message">Symptoms / Reason for Visit:</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Briefly describe your symptoms..."></textarea>
+                </fieldset>
+
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the privacy policy and medical terms.</label>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="submit-btn">Submit Request</button>
+                    <button type="reset" class="reset-btn">Clear Form</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Get In Touch</h2>
+        <div class="contact-info">
+            <div>
+                <i class="fas fa-map-marker-alt"></i>
+                <p>Majestic Plaza, Wakiso District<br>Kampala, Uganda</p>
+            </div>
+            <div>
+                <i class="fas fa-phone"></i>
+                <p>+256 759 663 933</p>
+            </div>
+            <div>
+                <i class="fas fa-envelope"></i>
+                <p>help@cityhospital.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 City General Hospital. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
